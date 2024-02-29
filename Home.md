@@ -1,5 +1,3 @@
-# eye
-
 Eye mechanism
 
 ## Hardware
