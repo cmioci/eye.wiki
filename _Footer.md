@@ -1,3 +1,3 @@
 ***
 
-`myProjects`
+`myProjects` - eyes
