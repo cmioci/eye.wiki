@@ -8,12 +8,12 @@ Eye mechanism
 
 ## Arduino
 
-pin|description
----|-----------
-A0 |joystick Y-axis
-A1 |joystick X-axis
-A2 |potentiometer
-2  |button
+pin |description
+----|-----------
+`A0`|joystick Y-axis
+`A1`|joystick X-axis
+`A2`|potentiometer
+`2 `|button
 
 ## Libs
 
