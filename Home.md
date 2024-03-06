@@ -1,4 +1,4 @@
-Eye mechanism
+Eye mechanism, original project [Nilheim Mechatronics](http://www.nilheim.co.uk/eye-mechanisms.html)
 
 ## Hardware
 
