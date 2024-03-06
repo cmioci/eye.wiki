@@ -4,7 +4,7 @@ Eye mechanism
 
 * Arduino UNO
 * [Adafruit PCA9685 PWM Servo](https://www.adafruit.com/product/815), learn [more](https://learn.adafruit.com/16-channel-pwm-servo-driver)
-* [Servo numbers](https://github.com/cmioci/eye/wiki/Servo-numbers)
+* [Servos](https://github.com/cmioci/eye/wiki/Servo-numbers)
 
 ## Arduino UNO
 
