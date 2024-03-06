@@ -13,6 +13,8 @@
 
 ## Calibrating your servos
 
+Servo pulse timing varies between different brands and models. Since it is an analog control circuit, there is often some variation between samples of the same brand and model.  For precise position control, you will want to calibrate the minumum and maximum pulse-widths in your code to match known positions of the servo.
+
 ``` c
 // Depending on your servo make, the pulse width min and max may vary you 
 // want these to be as small/large as possible without hitting the hard stop
@@ -34,8 +36,6 @@ int angleToPulse(int ang){
    return pulse;
 }
 ```
-
-Servo pulse timing varies between different brands and models. Since it is an analog control circuit, there is often some variation between samples of the same brand and model.  For precise position control, you will want to calibrate the minumum and maximum pulse-widths in your code to match known positions of the servo.
 
 ### Find the minimum
 Using the example code, edit SERVOMIN until the low-point of the sweep reaches the minimum range of travel.  It is best to approach this gradually and stop before the physical limit of travel is reached.
