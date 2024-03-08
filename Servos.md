@@ -1,4 +1,4 @@
-Micro Servo SG90
+## Micro Servo SG90
 
 cable colour|description
 ------------|-----------
