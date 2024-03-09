@@ -10,14 +10,14 @@ brown       |GND
 
 ![servo](https://github.com/cmioci/eye/assets/5063017/59372556-c024-4b71-aa15-5c627e0a5dc6)
 
-#|description
--|-----------
-0|EYES X
-1|EYES Y
-2|EYE DX LID UP
-3|EYE DX LID DOWN
-4|EYE SX LID UP
-5|EYE SX LID DOWN
+servo #|description
+-------|-----------
+0      |EYES X
+1      |EYES Y
+2      |EYE DX LID UP
+3      |EYE DX LID DOWN
+4      |EYE SX LID UP
+5      |EYE SX LID DOWN
 
 ## Calibrating your servos
 
@@ -68,5 +68,7 @@ pulselength = map(degrees, 0, 180, SERVOMIN, SERVOMAX);
 
 ## SERVO #1
 
-![servo1](https://github.com/cmioci/eye/assets/5063017/072a181f-d634-4cca-a9ec-18fb3d51f3e6)
+![servo1](https://github.com/cmioci/eye/assets/5063017/914e9941-eea4-4f02-bb79-f0e407815b8d)
+
+
 
