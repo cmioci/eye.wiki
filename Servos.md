@@ -66,4 +66,7 @@ pulselength = map(degrees, 0, 180, SERVOMIN, SERVOMAX);
 
 ![servo0](https://github.com/cmioci/eye/assets/5063017/bd86358c-d5af-460b-bffc-ba58449f2f4f)
 
+## SERVO #1
+
+![servo1](https://github.com/cmioci/eye/assets/5063017/072a181f-d634-4cca-a9ec-18fb3d51f3e6)
 
