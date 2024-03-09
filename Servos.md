@@ -61,3 +61,9 @@ The Arduino *map()* function is an easy way to convert between degrees of rotati
 ``` bash
 pulselength = map(degrees, 0, 180, SERVOMIN, SERVOMAX);
 ```
+
+## SERVO #0
+
+![servo0](https://github.com/cmioci/eye/assets/5063017/bd86358c-d5af-460b-bffc-ba58449f2f4f)
+
+
